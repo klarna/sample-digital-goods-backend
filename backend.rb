@@ -13,7 +13,7 @@ class Backend < Sinatra::Base
     @user = User.from_session(session)
   end
 
-  # This endpoind represents your home page
+  # This endpoint represents your home page
   get '/' do
     @articles = Article.all
 

@@ -1,7 +1,7 @@
 class RedirectTo < Sinatra::Base
   include Helpers
 
-  # Make purches and redirect to thank you page
+  # Make purchase and redirect to thank you page
   post '/purchase_and_redirect' do
     @user = User.create(session, params[:userToken], 'user@email.com') unless @user
 
